@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1059230168637",
+    "project_id": "pulsegram-f3bf4",
+    "storage_bucket": "pulsegram-f3bf4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1059230168637:android:077f24c48dda8df7775c54",
+        "android_client_info": {
+          "package_name": "com.example.pulsegram"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDU4lMgRyUZAH_pWFBnai7tmnujFIEhmto"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
